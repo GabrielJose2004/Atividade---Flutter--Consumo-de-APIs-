@@ -47,7 +47,7 @@ lib/
 1. Certifique-se de possuir o Flutter instalado e configurado em sua máquina (`flutter doctor`).
 2. Clone o repositório ou navegue até o diretório do projeto:
    ```bash
-   cd Exer_Busca_de_dados_API
+   cd Atividade---Flutter--Consumo-de-APIs-
    ```
 3. Instale as dependências declaradas:
    ```bash
